@@ -1,0 +1,9 @@
+{
+  "/not-found": "app/not-found.js",
+  "/page": "app/page.js",
+  "/dashboard/recruiter/jobs/page": "app/dashboard/recruiter/jobs/page.js",
+  "/dashboard/admin/page": "app/dashboard/admin/page.js",
+  "/dashboard/recruiter/jobs/[id]/applications/page": "app/dashboard/recruiter/jobs/[id]/applications/page.js",
+  "/dashboard/recruiter/page": "app/dashboard/recruiter/page.js",
+  "/dashboard/candidate/page": "app/dashboard/candidate/page.js"
+}
